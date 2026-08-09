@@ -1,0 +1,30 @@
+{
+    "layer": "top",
+    "position": "top", 
+    "height": 32,
+    "margin-top": 8,
+    "margin-left": 300,  // Lebarkan margin biar ngumpul ke tengah
+    "margin-right": 300, // Samakan dengan kiri
+
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["pulseaudio", "network", "battery"],
+
+    "clock": {
+        "format": "{:%H:%M }"
+    },
+    "network": {
+        "format": "󰤨",
+        "on-click": "kitty -e nmtui",
+        "format-disconnected": "󰤫"
+    },
+    "battery": {
+        "format": " {capacity}%",
+        "format-charging": " {capacity}%",
+  },
+    "pulseaudio": {
+      "format": "󰕾",
+      "on-click": "pavucontrol"
+    
+    }
+}

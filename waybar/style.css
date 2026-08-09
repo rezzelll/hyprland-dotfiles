@@ -1,0 +1,29 @@
+* {
+    border: none;
+    font-family: "CaskaydiaMono Nerd Font", Roboto, sans-serif;
+    font-size: 13px;
+}
+
+/* Tampilan Utama Dock */
+window#waybar {
+    background-color: rgba(24, 24, 37, 0.85); /* Warna glassmorphism dark */
+    border-radius: 16px;                       /* Membulat sempurna */
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Border tipis khas dock */
+    color: #cdd6f4;
+}
+
+/* Styling Modul Di Dalam Dock */
+#workspaces, #clock, #pulseaudio, #network, #battery {
+    padding: 2px 10px;
+    margin: 3px 2px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: #6c7086;
+}
+
+#workspaces button.active {
+    color: #89b4fa;
+    font-weight: bold;
+}
